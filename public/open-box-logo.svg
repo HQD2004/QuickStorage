@@ -1,0 +1,13 @@
+<svg width="160" height="160" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="160" height="160" rx="32" fill="#0F766E"/>
+  <path d="M35 66L80 42L125 66L80 90L35 66Z" fill="#FBBF24"/>
+  <path d="M35 66L80 90V130L35 106V66Z" fill="#D97706"/>
+  <path d="M125 66L80 90V130L125 106V66Z" fill="#B45309"/>
+  <path d="M80 90L125 66L103 54L58 78L80 90Z" fill="#F59E0B"/>
+  <path d="M80 90L35 66L57 54L102 78L80 90Z" fill="#FCD34D"/>
+  <path d="M35 66L58 35L80 42L57 54L35 66Z" fill="#FEF3C7"/>
+  <path d="M125 66L102 35L80 42L103 54L125 66Z" fill="#FDE68A"/>
+  <path d="M58 78L80 90L102 78L80 66L58 78Z" fill="#92400E"/>
+  <path d="M80 90V130" stroke="#78350F" stroke-width="5" stroke-linecap="round"/>
+  <path d="M35 66L80 90L125 66" stroke="#78350F" stroke-width="5" stroke-linejoin="round"/>
+</svg>
